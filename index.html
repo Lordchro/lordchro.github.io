@@ -181,6 +181,27 @@
       border: 1px solid rgba(88, 166, 255, 0.3);
     }
 
+    /* ===== Section Projets ===== */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .projects-grid .card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .projects-grid .card .badge-row { margin-top: 0.25rem; }
+
+    .card-actions {
+      margin-top: auto;
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
     /* ===== Contact ===== */
     .contact-box { text-align: center; padding: 2rem 1.5rem; }
 
@@ -258,6 +279,57 @@
         <a href="https://ecommerce-shop-ryai.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
           Découvrir TechShop →
         </a>
+      </div>
+    </section>
+
+    <!-- ===== PROJETS ===== -->
+    <section id="projets" aria-labelledby="projets-title">
+      <h2 id="projets-title">💼 Projets</h2>
+      <div class="projects-grid">
+        <div class="card">
+          <h3>Mini-Netflix Clone</h3>
+          <div class="badge-row">
+            <span class="badge">HTML5</span>
+            <span class="badge">CSS3</span>
+            <span class="badge">JavaScript (ES6+)</span>
+            <span class="badge">API TMDB</span>
+          </div>
+          <p>
+            Interface de streaming inspirée de Netflix connectée à l'API TMDB : catalogue
+            par catégories, recherche en direct, modale de détails avec bande-annonce
+            YouTube et gestion de « Ma Liste » via localStorage.
+          </p>
+          <div class="card-actions">
+            <a href="https://lordchro.github.io/mini-netflix-clone/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Démo en ligne →
+            </a>
+            <a href="https://github.com/Lordchro/mini-netflix-clone" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Code source
+            </a>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Real-Time Chat</h3>
+          <div class="badge-row">
+            <span class="badge">Node.js</span>
+            <span class="badge">Express</span>
+            <span class="badge">Socket.io</span>
+            <span class="badge">HTML5/CSS3/JS</span>
+          </div>
+          <p>
+            Application de messagerie instantanée avec salons de discussion, liste
+            des utilisateurs connectés en direct et indicateur de frappe
+            (« est en train d'écrire... »).
+          </p>
+          <div class="card-actions">
+            <a href="&lt;TON_URL_RENDER&gt;" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Démo en ligne →
+            </a>
+            <a href="https://github.com/Lordchro/real-time-chat" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Code source
+            </a>
+          </div>
+        </div>
       </div>
     </section>
 
