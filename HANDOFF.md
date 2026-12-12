@@ -7,7 +7,20 @@ Dernière mise à jour : 12/12/2026
 - Déploiement : GitHub Pages (`lordchro.github.io`).
 - Thème : dark (variables CSS dans `:root`), responsive via CSS Grid `auto-fit/minmax(280px, 1fr)`.
 
-## Dernier changement (12/12/2026)
+## Dernier changement (12/12/2026 — bis)
+Ajout du lien/profil **LinkedIn** (`https://www.linkedin.com/in/romaric-takoubo-42b855338`) dans 3 emplacements :
+
+1. **Hero** (`header.hero .actions`) : bouton `btn btn-secondary` « LinkedIn » avec icône SVG inline (18×18, viewBox 0 0 24 24, `fill: currentColor` via `.btn svg`), placé après « Me contacter ».
+2. **Contact** (`#contact .links-row`) : bouton identique au lien GitHub existant, libellé « LinkedIn — Romaric Takoubo », juste après le lien GitHub.
+3. **Footer** : nouveau paragraphe `.footer-social` au-dessus du copyright, lien discret (icône SVG 14×14 + texte), avec CSS ajouté : `footer a` (couleur muted, hover → `var(--accent)`), `footer a:hover`, `footer svg`, `.footer-social`.
+
+**Règles respectées sur les 3 liens** : `target="_blank" rel="noopener noreferrer"`, `aria-label="LinkedIn"`, SVG `aria-hidden="true"`.
+
+**Note multilingue** : le site est monolingue (français) — aucun système i18n n'existe, rien à traduire. Le libellé « LinkedIn » est identique en FR/EN.
+
+**Responsive** : aucun nouveau layout — réutilisation de `.actions` / `.links-row` (flex + `flex-wrap`) ; le footer reste centré. Desktop et mobile OK sans media query supplémentaire.
+
+## Historique — 12/12/2026
 Ajout d'une 4ᵉ carte projet dans la section **💼 Projets** (`#projets`) :
 
 **SaaS Multi-Tenant — Devis & Interventions IA**
@@ -19,7 +32,8 @@ Ajout d'une 4ᵉ carte projet dans la section **💼 Projets** (`#projets`) :
 
 ## Vérifications effectuées
 - Équilibre des balises : 19 `<div>` / 19 `</div>`.
-- 8 liens externes, tous avec `target="_blank" rel="noopener noreferrer"`.
+- 11 liens externes (dont 3 LinkedIn), tous avec `target="_blank" rel="noopener noreferrer"`.
+- 14 balises `<a>` ouvrantes = 14 fermantes ; 19 `<div>` / 19 `</div>`.
 - Responsive : la carte réutilise les classes existantes (`projects-grid`, `card-actions` avec `flex-wrap`, media query ≤600px) — comportement desktop (3 colonnes auto-fit) et mobile (empilement) garanti sans nouveau CSS.
 - Langue : le site est monolingue (français), la carte suit la même langue.
 
