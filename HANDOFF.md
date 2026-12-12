@@ -7,8 +7,15 @@ Dernière mise à jour : 12/12/2026
 - Déploiement : GitHub Pages (`lordchro.github.io`).
 - Thème : dark (variables CSS dans `:root`), responsive via CSS Grid `auto-fit/minmax(280px, 1fr)`.
 
+## Dernier changement (12/12/2026 — ter)
+Alignement des 3 URL LinkedIn sur l'URL canonique fournie par le propriétaire, **avec le `/` final** :
+`https://www.linkedin.com/in/romaric-takoubo-42b855338/`
+(seuls les 3 attributs `href` ont changé ; design, icônes et attributs inchangés).
+
+⚠️ **Piège PowerShell à éviter** : ne pas modifier ce fichier avec `Get-Content`/`Set-Content` de Windows PowerShell 5.1 — la lecture sans BOM en encodage ANSI **casse les caractères accentués et emoji** (double-encodage UTF-8). Utiliser l'éditeur de VS Code, ou `[System.IO.File]::ReadAllText($p, [Text.Encoding]::UTF8)` + `WriteAllText` avec `UTF8Encoding($false)` (sans BOM).
+
 ## Dernier changement (12/12/2026 — bis)
-Ajout du lien/profil **LinkedIn** (`https://www.linkedin.com/in/romaric-takoubo-42b855338`) dans 3 emplacements :
+Ajout du lien/profil **LinkedIn** dans 3 emplacements :
 
 1. **Hero** (`header.hero .actions`) : bouton `btn btn-secondary` « LinkedIn » avec icône SVG inline (18×18, viewBox 0 0 24 24, `fill: currentColor` via `.btn svg`), placé après « Me contacter ».
 2. **Contact** (`#contact .links-row`) : bouton identique au lien GitHub existant, libellé « LinkedIn — Romaric Takoubo », juste après le lien GitHub.
